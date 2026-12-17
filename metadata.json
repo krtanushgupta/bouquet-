@@ -1,0 +1,6 @@
+{
+  "name": "Tulipa — Botanical 3D Study",
+  "description": "An interactive, photorealistic 3D botanical study of Tulipa gesneriana with subsurface scattering, organic kinematics, and studio macro lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
